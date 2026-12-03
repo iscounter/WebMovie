@@ -1,0 +1,23 @@
+[
+    {
+        "id": "a1",
+        "title": "BACHELOR POINT - SEASON 5",
+        "slug": "bachelor-point-5",
+        "poster": "https://placehold.co/300x450/1a1a2e/9b59b6?text=BACHELOR+POINT+-+SEASON+5",
+        "banner": "",
+        "description": "",
+        "genre": [
+            "Comedy",
+            "Drama"
+        ],
+        "rating": "",
+        "status": "ongoing",
+        "episode_count": 8,
+        "aired": "",
+        "studio": "",
+        "status_pub": "published",
+        "featured": false,
+        "created_at": "2026-08-24",
+        "views": 96
+    }
+]
